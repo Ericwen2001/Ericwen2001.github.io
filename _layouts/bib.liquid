@@ -176,7 +176,7 @@
     {% assign entrytype_text = entrytype | strip_html | strip %}
     {% capture periodical %}{{ entrytype }}{% if entrytype_text != "" and entryyear != "" %}, {% endif %}{{ entrymonth }}{{ entryyear }}{% endcapture %}
     <div class="periodical">
-      {{ periodical | strip }}
+      {{ periodical | strip }}{% if entry.award_pdf and entry.award_name %} ({{ entry.award_name }}){% endif %}
     </div>
     <div class="periodical">
       {{ entry.note | strip }}
@@ -184,7 +184,11 @@
 
     <!-- Links/Buttons -->
     <div class="links">
-      {% if entry.award %}
+      {% if entry.award_pdf %}
+        <a href="{{ entry.award_pdf | prepend: '/assets/pdf/' | relative_url }}" class="btn btn-sm z-depth-0" target="_blank" rel="noopener noreferrer" title="View award certificate (PDF)">
+          Certificate
+        </a>
+      {% elsif entry.award %}
         <a class="award btn btn-sm z-depth-0" role="button">
           {%- if entry.award_name %}{{ entry.award_name }}{% else %}Awarded{% endif -%}
         </a>

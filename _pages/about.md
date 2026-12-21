@@ -2,8 +2,8 @@
 layout: about
 title: about
 permalink: /
-subtitle: MRes Student @ <a href="http://web.inf.ed.ac.uk/ipab" target="_blank">School of Informatics</a>, 
-  <a href="https://www.ed.ac.uk" target="_blank">University of Edinburgh</a> 
+subtitle: >
+  Second-year PhD student · <a href="https://christopherlu.github.io/group_website/">RoMA Lab</a> · <a href="https://www.ucl.ac.uk/">University College London</a>
 
 profile:
   align: right
@@ -18,10 +18,11 @@ social: true  # includes social icons at the bottom of the page
 nav_order: 0
 ---
 <h2>about me</h2>
-I am an MRes graduate from the School of Informatics, University of Edinburgh, supervised by <a href="https://christopherlu.github.io/" target="_blank">Prof. Chris Xiaoxuan Lu</a> . 
 
-My research focuses on advancing the robustness, efficiency, and adaptability of multimodal sensor learning. These efforts aim to support applications (e.g. localization, mapping) in mobile robots, autonomous vehicles, and AIoT systems. Currently, my work emphasizes leveraging **thermal cameras** and **4D imaging radar** to overcome challenges posed by adverse weather and illumination conditions.
+I’m a second-year PhD student in the [RoMA Lab](https://christopherlu.github.io/group_website/) at [University College London](https://www.ucl.ac.uk/), working with [Prof. Chris Xiaoxuan Lu](https://christopherlu.github.io/). My PhD is generously funded in full by [UCL’s Department of Computer Science](https://www.ucl.ac.uk/engineering/computer-science/).
 
-I received my BSc degree with the first class honour School of Informatics, University of Edinburgh (2019-2023).
+My research focuses on **robot learning** and the reliable deployment of **vision-language-action (VLA) models**. Our [recent work](https://arxiv.org/abs/2612.08282) on zero-shot deployment shifts the focus from training a policy for a fixed camera view to choosing a camera view for a fixed policy.
 
-👉 I am open to collaborations and potential PhD/research internships in 2024. Please feel free to reach out via email wenxiangyu2001[at]gmail.com if you think we could work together!
+Previously, I earned an MRes and a BSc with first-class honours at the [University of Edinburgh](https://informatics.ed.ac.uk/), where I studied **multimodal perception** using thermal cameras, 4D imaging radar, and Wi-Fi receivers.
+
+I’m currently looking for **research collaborations and internship opportunities**. Please feel free to [get in touch](mailto:wenxiangyu2001@gmail.com).
